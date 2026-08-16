@@ -229,4 +229,4 @@ Your support helps me continue developing and maintaining this project. Thank yo
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=stasmarkin/sm_td&type=Date)](https://star-history.com/#stasmarkin/sm_td&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=stasmarkin/sm_td&type=Date)](https://star-history.dera.page/#stasmarkin/sm_td&Date)
